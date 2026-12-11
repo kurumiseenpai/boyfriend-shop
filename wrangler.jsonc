@@ -1,1 +1,1 @@
-{"name":"boyfriend-shop","main":"worker.js","compatibility_date":"2026-01-01","assets":{"directory":"./public","binding":"ASSETS","run_worker_first":true},"d1_databases":[{"binding":"DB","database_name":"boyfriend-shop","database_id":"REPLACE_WITH_D1_DATABASE_ID"}]}
+{"name":"boyfriend-shop","main":"worker.js","compatibility_date":"2026-01-01","assets":{"directory":"./public","binding":"ASSETS","run_worker_first":true},"d1_databases":[{"binding":"DB","database_name":"boyfriend-shop","database_id":"23f45ecb-22ed-4ff3-bf5a-1711847b0724"}]}
